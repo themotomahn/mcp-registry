@@ -1,0 +1,15 @@
+name: izzey
+type: remote
+meta:
+  category: productivity
+  tags:
+    - web
+    - inspection
+    - remote
+about:
+  title: Izzey by Operlynq
+  description: Read, find, verify and inspect public web pages. Read-only, no account needed.
+  icon: https://izzey.operlynq.com/favicon.svg
+remote:
+  transport_type: streamable-http
+  url: https://izzey.operlynq.com/mcp
